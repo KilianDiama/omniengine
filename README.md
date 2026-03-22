@@ -1,3 +1,4 @@
+⚡ Engineered by Kiliandiama | The Diama Protocol [10/10] | All rights reserved.
 OmniEngine
 
 OmniEngine is a secure, signed, and conflict-resistant distributed storage engine designed for P2P applications, multi-device setups, or any system that demands absolute integrity and confidentiality.
